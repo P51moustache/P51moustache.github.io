@@ -10,15 +10,15 @@
   <header><div class="wrap">
     <div class="kicker">PUCKIQ</div>
     <h1>Privacy policy</h1>
-    <p>Effective November 5, 2026</p>
+    <p>Effective November 25, 2026</p>
     <nav><a href="index.html">Home</a><a href="support.html">Support</a><a href="terms.html">Terms</a></nav>
   </div></header>
   <main class="wrap">
     <section>
       <h2>The short version</h2>
       <ul>
-        <li>PuckIQ works without an account. Your roster and settings stay on your phone unless you turn on backup or join a League Room.</li>
-        <li>A League Room shares your team only with the members of that room. Player alerts use only your phone's push token and the NHL players you follow.</li>
+        <li>PuckIQ works without an account. Your roster and settings stay on your phone unless you turn on backup, join a League Room, or follow tonight's games on your Lock Screen.</li>
+        <li>A League Room shares your team only with the members of that room. Player alerts use only your phone's push token and the NHL players you follow. A Lock Screen Live Activity sends tonight's team to our server so it can keep the score current, and it's deleted within a few days.</li>
         <li>No ads. No tracking across other apps or websites. We never sell your data.</li>
         <li>Usage stats tied to a random install ID help us improve the app, and you can turn them off in Settings.</li>
         <li>PuckIQ never signs in to your fantasy league and never changes your lineup.</li>
@@ -27,7 +27,7 @@
 
     <section>
       <h2>What stays on your device</h2>
-      <p>The players you add, your league's lineup slots and scoring, and your preferences are stored on your phone. Lineup reminders are scheduled on your phone by iOS. Player alerts, if you turn them on, come from our server (see below).</p>
+      <p>The players you add, your league's lineup slots and scoring, and your preferences are stored on your phone. Lineup reminders are scheduled on your phone by iOS. Player alerts, if you turn them on, come from our server, and so do the score updates for a Lock Screen Live Activity, which needs tonight's team on our server (see below).</p>
 
       <h2>Optional account and backup</h2>
       <p>If you choose <strong>Continue with Apple</strong> in Settings, Apple shares a user identifier and an email address with us (you can choose Apple's private relay address). We use them only to back up your teams, restore them on a new phone, and, if you use one, to run your League Room. The account and backup are stored with <strong>Supabase</strong>, our backend provider.</p>
@@ -46,6 +46,9 @@
 
       <h2>Player alerts</h2>
       <p>If you turn on scratch or goal alerts or the morning brief, the app sends our server your phone's push token (issued by Apple through <strong>Expo</strong>, which delivers the notifications), the NHL player IDs you follow, which alerts you want, your device's time zone, and the app version. They are not linked to your account. We use them only to send those alerts at the right time, plus a short log of alerts already sent so you never get the same one twice; that log is deleted after a few days. Turning alerts off removes your push token, your player list, and that log.</p>
+
+      <h2>Lock Screen Live Activity</h2>
+      <p>While PuckIQ shows tonight's games on your Lock Screen, it keeps the score current even when the app is closed. To do that, the app sends our server the Live Activity's push token (issued by Apple) and tonight's team: its name, its players (NHL player IDs and names, with their teams and positions, and who is on injured reserve), your league's lineup slots and scoring, tonight's lineup, and whether you're on Pro. It is not linked to your account. Our server uses it only to work out your score as games go on and send the updates to your Lock Screen through Apple's push service. It is deleted when the Live Activity ends in the app, and in any case within three days after that game day. You can turn Live Activities off for PuckIQ in iOS Settings.</p>
 
       <h2>Purchases</h2>
       <p>PuckIQ Pro is sold through Apple. We never see your payment details. <strong>RevenueCat</strong> processes your subscription status using Apple's purchase receipts and an app user ID: an anonymous ID, or your PuckIQ account ID if you've signed in.</p>
@@ -73,8 +76,8 @@
 
       <h2>Service providers</h2>
       <ul>
-        <li><strong>Apple</strong>: purchases and Sign in with Apple</li>
-        <li><strong>Supabase</strong>: hockey data feed, optional account, team backup, League Room, player alert settings, and feedback you send</li>
+        <li><strong>Apple</strong>: purchases, Sign in with Apple, and delivering Lock Screen Live Activity updates</li>
+        <li><strong>Supabase</strong>: hockey data feed, optional account, team backup, League Room, player alert settings, Lock Screen Live Activity data, and feedback you send</li>
         <li><strong>Expo</strong>: delivers player alerts to your phone through Apple's push service</li>
         <li><strong>RevenueCat</strong>: subscription status</li>
         <li><strong>PostHog</strong>: usage stats</li>
@@ -82,7 +85,7 @@
       </ul>
 
       <h2>Retention</h2>
-      <p>Your backup is kept until you delete your account. League Room data is kept while you're a member (reactions for 7 days). Player alert settings are kept until you turn alerts off, or until Apple tells us the push token no longer works. Feedback is kept until it's no longer needed to follow up or improve the app; email us to have yours deleted sooner. Usage events are kept only as long as they're useful for improving the app.</p>
+      <p>Your backup is kept until you delete your account. League Room data is kept while you're a member (reactions for 7 days). Player alert settings are kept until you turn alerts off, or until Apple tells us the push token no longer works. Lock Screen Live Activity data is kept for at most three days after the game day it follows. Feedback is kept until it's no longer needed to follow up or improve the app; email us to have yours deleted sooner. Usage events are kept only as long as they're useful for improving the app.</p>
 
       <h2>Children</h2>
       <p>PuckIQ is not directed to children under 13, and we don't knowingly collect personal information from them. If you think a child under 13 has given us personal information, email us and we'll delete it.</p>
