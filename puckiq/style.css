@@ -20,3 +20,12 @@ small, .muted { color: var(--sub); }
 nav { display: flex; gap: 16px; margin-top: 14px; font-size: 14px; }
 nav a { color: #fff; }
 footer { color: var(--sub); font-size: 13px; padding: 0 20px 40px; }
+.lead { font-size: 18px; }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px; margin: 14px 0; }
+.tile { border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; }
+.tile b { display: block; font-size: 28px; font-weight: 900; font-variant-numeric: tabular-nums; }
+.tile span { color: var(--sub); font-size: 14px; }
+.scroll { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; font-variant-numeric: tabular-nums; }
+th, td { text-align: left; padding: 7px 8px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+th { color: var(--sub); font-weight: 700; }

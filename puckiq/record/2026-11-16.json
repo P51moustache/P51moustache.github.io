@@ -1,0 +1,255 @@
+{
+ "monday": "2026-11-16",
+ "sunday": "2026-11-22",
+ "teams": [
+  {
+   "team": "Team 1",
+   "puckiq": 203.8,
+   "setAndForget": 173.7,
+   "startActive": 200.8,
+   "best": 204.8,
+   "puckiqGames": 38,
+   "setAndForgetGames": 27,
+   "scratchesDodged": 3,
+   "pickup": {
+    "name": "Mikael Granlund",
+    "position": "C",
+    "gain": 13.4
+   },
+   "topFreeAgent": {
+    "name": "Joonas Korpisalo",
+    "position": "G",
+    "gain": 16.4
+   }
+  },
+  {
+   "team": "Team 2",
+   "puckiq": 276.2,
+   "setAndForget": 235.4,
+   "startActive": 276.2,
+   "best": 287.1,
+   "puckiqGames": 38,
+   "setAndForgetGames": 31,
+   "scratchesDodged": 2,
+   "pickup": {
+    "name": "Lenni Hameenaho",
+    "position": "RW",
+    "gain": -0.9
+   },
+   "topFreeAgent": {
+    "name": "Joonas Korpisalo",
+    "position": "G",
+    "gain": 16.4
+   }
+  },
+  {
+   "team": "Team 3",
+   "puckiq": 339.9,
+   "setAndForget": 263.5,
+   "startActive": 332.3,
+   "best": 358.1,
+   "puckiqGames": 36,
+   "setAndForgetGames": 28,
+   "scratchesDodged": 2,
+   "pickup": {
+    "name": "Lenni Hameenaho",
+    "position": "RW",
+    "gain": 6
+   },
+   "topFreeAgent": {
+    "name": "Joonas Korpisalo",
+    "position": "G",
+    "gain": 16.4
+   }
+  },
+  {
+   "team": "Team 4",
+   "puckiq": 152.8,
+   "setAndForget": 123.3,
+   "startActive": 143,
+   "best": 152.8,
+   "puckiqGames": 38,
+   "setAndForgetGames": 31,
+   "scratchesDodged": 1,
+   "pickup": {
+    "name": "Devon Levi",
+    "position": "G",
+    "gain": 1.2
+   },
+   "topFreeAgent": {
+    "name": "Joonas Korpisalo",
+    "position": "G",
+    "gain": 16.4
+   }
+  },
+  {
+   "team": "Team 5",
+   "puckiq": 333.1,
+   "setAndForget": 315.5,
+   "startActive": 333.1,
+   "best": 345.2,
+   "puckiqGames": 35,
+   "setAndForgetGames": 34,
+   "scratchesDodged": 2,
+   "pickup": {
+    "name": "Devon Levi",
+    "position": "G",
+    "gain": 9.2
+   },
+   "topFreeAgent": {
+    "name": "Joonas Korpisalo",
+    "position": "G",
+    "gain": 16.4
+   }
+  },
+  {
+   "team": "Team 6",
+   "puckiq": 337,
+   "setAndForget": 228.9,
+   "startActive": 292.2,
+   "best": 356.1,
+   "puckiqGames": 36,
+   "setAndForgetGames": 27,
+   "scratchesDodged": 4,
+   "pickup": {
+    "name": "Devon Levi",
+    "position": "G",
+    "gain": 9.2
+   },
+   "topFreeAgent": {
+    "name": "Joonas Korpisalo",
+    "position": "G",
+    "gain": 16.4
+   }
+  },
+  {
+   "team": "Team 7",
+   "puckiq": 296.6,
+   "setAndForget": 265.5,
+   "startActive": 280.9,
+   "best": 327.3,
+   "puckiqGames": 35,
+   "setAndForgetGames": 32,
+   "scratchesDodged": 2,
+   "pickup": {
+    "name": "Victor Olofsson",
+    "position": "LW",
+    "gain": 13.7
+   },
+   "topFreeAgent": {
+    "name": "Joonas Korpisalo",
+    "position": "G",
+    "gain": 16.4
+   }
+  },
+  {
+   "team": "Team 8",
+   "puckiq": 171.8,
+   "setAndForget": 166.2,
+   "startActive": 171.8,
+   "best": 178.2,
+   "puckiqGames": 29,
+   "setAndForgetGames": 27,
+   "scratchesDodged": 1,
+   "pickup": {
+    "name": "Mikael Granlund",
+    "position": "C",
+    "gain": 12.3
+   },
+   "topFreeAgent": {
+    "name": "Joonas Korpisalo",
+    "position": "G",
+    "gain": 16.4
+   }
+  },
+  {
+   "team": "Team 9",
+   "puckiq": 209.3,
+   "setAndForget": 189.6,
+   "startActive": 209.3,
+   "best": 217.3,
+   "puckiqGames": 37,
+   "setAndForgetGames": 31,
+   "scratchesDodged": 2,
+   "pickup": {
+    "name": "Devon Levi",
+    "position": "G",
+    "gain": 5.6
+   },
+   "topFreeAgent": {
+    "name": "Joonas Korpisalo",
+    "position": "G",
+    "gain": 16.4
+   }
+  },
+  {
+   "team": "Team 10",
+   "puckiq": 327.3,
+   "setAndForget": 258.8,
+   "startActive": 327.3,
+   "best": 357.6,
+   "puckiqGames": 36,
+   "setAndForgetGames": 26,
+   "scratchesDodged": 1,
+   "pickup": {
+    "name": "Mikael Granlund",
+    "position": "C",
+    "gain": -10.2
+   },
+   "topFreeAgent": {
+    "name": "Joonas Korpisalo",
+    "position": "G",
+    "gain": 16.4
+   }
+  },
+  {
+   "team": "Team 11",
+   "puckiq": 312.6,
+   "setAndForget": 276.9,
+   "startActive": 312.6,
+   "best": 321.4,
+   "puckiqGames": 36,
+   "setAndForgetGames": 28,
+   "scratchesDodged": 4,
+   "pickup": {
+    "name": "Devon Levi",
+    "position": "G",
+    "gain": 3.8
+   },
+   "topFreeAgent": {
+    "name": "Joonas Korpisalo",
+    "position": "G",
+    "gain": 16.4
+   }
+  },
+  {
+   "team": "Team 12",
+   "puckiq": 296.5,
+   "setAndForget": 219.7,
+   "startActive": 250.3,
+   "best": 306.6,
+   "puckiqGames": 35,
+   "setAndForgetGames": 30,
+   "scratchesDodged": 2,
+   "pickup": {
+    "name": "Cole Hutson",
+    "position": "D",
+    "gain": -8.7
+   },
+   "topFreeAgent": {
+    "name": "Joonas Korpisalo",
+    "position": "G",
+    "gain": 16.4
+   }
+  }
+ ],
+ "total": {
+  "puckiq": 3256.9,
+  "setAndForget": 2717,
+  "startActive": 3129.8,
+  "best": 3412.5,
+  "puckiqGames": 429,
+  "setAndForgetGames": 352,
+  "scratchesDodged": 26
+ }
+}

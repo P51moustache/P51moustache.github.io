@@ -1,0 +1,255 @@
+{
+ "monday": "2026-11-09",
+ "sunday": "2026-11-15",
+ "teams": [
+  {
+   "team": "Team 1",
+   "puckiq": 265.9,
+   "setAndForget": 203.7,
+   "startActive": 259,
+   "best": 278.1,
+   "puckiqGames": 42,
+   "setAndForgetGames": 31,
+   "scratchesDodged": 1,
+   "pickup": {
+    "name": "Sam Reinhart",
+    "position": "C",
+    "gain": 48.8
+   },
+   "topFreeAgent": {
+    "name": "Joonas Korpisalo",
+    "position": "G",
+    "gain": 19.4
+   }
+  },
+  {
+   "team": "Team 2",
+   "puckiq": 381.2,
+   "setAndForget": 318.9,
+   "startActive": 376.4,
+   "best": 398.4,
+   "puckiqGames": 41,
+   "setAndForgetGames": 31,
+   "scratchesDodged": 3,
+   "pickup": {
+    "name": "Matthew Tkachuk",
+    "position": "LW",
+    "gain": 1.7
+   },
+   "topFreeAgent": {
+    "name": "Joonas Korpisalo",
+    "position": "G",
+    "gain": 19.4
+   }
+  },
+  {
+   "team": "Team 3",
+   "puckiq": 281.7,
+   "setAndForget": 238.6,
+   "startActive": 273,
+   "best": 307.1,
+   "puckiqGames": 37,
+   "setAndForgetGames": 31,
+   "scratchesDodged": 2,
+   "pickup": {
+    "name": "Seth Jones",
+    "position": "D",
+    "gain": 31.2
+   },
+   "topFreeAgent": {
+    "name": "Joonas Korpisalo",
+    "position": "G",
+    "gain": 19.4
+   }
+  },
+  {
+   "team": "Team 4",
+   "puckiq": 250,
+   "setAndForget": 225.6,
+   "startActive": 250.1,
+   "best": 250.2,
+   "puckiqGames": 44,
+   "setAndForgetGames": 36,
+   "scratchesDodged": 0,
+   "pickup": {
+    "name": "Seth Jones",
+    "position": "D",
+    "gain": 28.3
+   },
+   "topFreeAgent": {
+    "name": "Joonas Korpisalo",
+    "position": "G",
+    "gain": 0
+   }
+  },
+  {
+   "team": "Team 5",
+   "puckiq": 280.9,
+   "setAndForget": 283.6,
+   "startActive": 284.5,
+   "best": 332.2,
+   "puckiqGames": 33,
+   "setAndForgetGames": 32,
+   "scratchesDodged": 3,
+   "pickup": {
+    "name": "Mikael Granlund",
+    "position": "C",
+    "gain": 15.9
+   },
+   "topFreeAgent": {
+    "name": "Joonas Korpisalo",
+    "position": "G",
+    "gain": 19.4
+   }
+  },
+  {
+   "team": "Team 6",
+   "puckiq": 134.9,
+   "setAndForget": 117.2,
+   "startActive": 130.8,
+   "best": 163.3,
+   "puckiqGames": 32,
+   "setAndForgetGames": 27,
+   "scratchesDodged": 5,
+   "pickup": {
+    "name": "Jacob Fowler",
+    "position": "G",
+    "gain": 24.2
+   },
+   "topFreeAgent": {
+    "name": "Joonas Korpisalo",
+    "position": "G",
+    "gain": 19.4
+   }
+  },
+  {
+   "team": "Team 7",
+   "puckiq": 331.7,
+   "setAndForget": 277.2,
+   "startActive": 331.7,
+   "best": 331.7,
+   "puckiqGames": 42,
+   "setAndForgetGames": 35,
+   "scratchesDodged": 0,
+   "pickup": {
+    "name": "Matthew Tkachuk",
+    "position": "LW",
+    "gain": 31.4
+   },
+   "topFreeAgent": {
+    "name": "Joonas Korpisalo",
+    "position": "G",
+    "gain": 19.4
+   }
+  },
+  {
+   "team": "Team 8",
+   "puckiq": 115.1,
+   "setAndForget": 109.1,
+   "startActive": 115.1,
+   "best": 115.1,
+   "puckiqGames": 27,
+   "setAndForgetGames": 25,
+   "scratchesDodged": 1,
+   "pickup": {
+    "name": "Seth Jones",
+    "position": "D",
+    "gain": 31.2
+   },
+   "topFreeAgent": {
+    "name": "Joonas Korpisalo",
+    "position": "G",
+    "gain": 19.4
+   }
+  },
+  {
+   "team": "Team 9",
+   "puckiq": 252,
+   "setAndForget": 211.1,
+   "startActive": 253,
+   "best": 267.9,
+   "puckiqGames": 36,
+   "setAndForgetGames": 30,
+   "scratchesDodged": 0,
+   "pickup": {
+    "name": "Seth Jones",
+    "position": "D",
+    "gain": 32.2
+   },
+   "topFreeAgent": {
+    "name": "Joonas Korpisalo",
+    "position": "G",
+    "gain": 19.4
+   }
+  },
+  {
+   "team": "Team 10",
+   "puckiq": 219.3,
+   "setAndForget": 193.4,
+   "startActive": 213.4,
+   "best": 231.7,
+   "puckiqGames": 35,
+   "setAndForgetGames": 30,
+   "scratchesDodged": 1,
+   "pickup": {
+    "name": "Sam Reinhart",
+    "position": "C",
+    "gain": 55.7
+   },
+   "topFreeAgent": {
+    "name": "Joonas Korpisalo",
+    "position": "G",
+    "gain": 19.4
+   }
+  },
+  {
+   "team": "Team 11",
+   "puckiq": 317,
+   "setAndForget": 295.8,
+   "startActive": 317,
+   "best": 318,
+   "puckiqGames": 38,
+   "setAndForgetGames": 31,
+   "scratchesDodged": 2,
+   "pickup": {
+    "name": "Seth Jones",
+    "position": "D",
+    "gain": 31.2
+   },
+   "topFreeAgent": {
+    "name": "Joonas Korpisalo",
+    "position": "G",
+    "gain": 19.4
+   }
+  },
+  {
+   "team": "Team 12",
+   "puckiq": 194.1,
+   "setAndForget": 160.6,
+   "startActive": 194.1,
+   "best": 204.3,
+   "puckiqGames": 36,
+   "setAndForgetGames": 29,
+   "scratchesDodged": 0,
+   "pickup": {
+    "name": "Seth Jones",
+    "position": "D",
+    "gain": 31.2
+   },
+   "topFreeAgent": {
+    "name": "Joonas Korpisalo",
+    "position": "G",
+    "gain": 19.4
+   }
+  }
+ ],
+ "total": {
+  "puckiq": 3023.8,
+  "setAndForget": 2634.8,
+  "startActive": 2998.1,
+  "best": 3198,
+  "puckiqGames": 443,
+  "setAndForgetGames": 368,
+  "scratchesDodged": 18
+ }
+}

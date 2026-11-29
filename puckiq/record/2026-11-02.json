@@ -1,0 +1,255 @@
+{
+ "monday": "2026-11-02",
+ "sunday": "2026-11-08",
+ "teams": [
+  {
+   "team": "Team 1",
+   "puckiq": 283.9,
+   "setAndForget": 235.3,
+   "startActive": 278.9,
+   "best": 296.7,
+   "puckiqGames": 43,
+   "setAndForgetGames": 37,
+   "scratchesDodged": 2,
+   "pickup": {
+    "name": "Joel Farabee",
+    "position": "LW",
+    "gain": 30.7
+   },
+   "topFreeAgent": {
+    "name": "Logan Stankoven",
+    "position": "C",
+    "gain": 7
+   }
+  },
+  {
+   "team": "Team 2",
+   "puckiq": 267.9,
+   "setAndForget": 215.6,
+   "startActive": 267.9,
+   "best": 304.4,
+   "puckiqGames": 42,
+   "setAndForgetGames": 34,
+   "scratchesDodged": 1,
+   "pickup": {
+    "name": "Joel Farabee",
+    "position": "LW",
+    "gain": 30.7
+   },
+   "topFreeAgent": {
+    "name": "Logan Stankoven",
+    "position": "C",
+    "gain": 5.2
+   }
+  },
+  {
+   "team": "Team 3",
+   "puckiq": 221.8,
+   "setAndForget": 209.3,
+   "startActive": 221.8,
+   "best": 221.8,
+   "puckiqGames": 35,
+   "setAndForgetGames": 29,
+   "scratchesDodged": 1,
+   "pickup": {
+    "name": "Joel Farabee",
+    "position": "LW",
+    "gain": 30.7
+   },
+   "topFreeAgent": {
+    "name": "Logan Stankoven",
+    "position": "C",
+    "gain": 24.6
+   }
+  },
+  {
+   "team": "Team 4",
+   "puckiq": 302.7,
+   "setAndForget": 216.6,
+   "startActive": 302.7,
+   "best": 340.4,
+   "puckiqGames": 42,
+   "setAndForgetGames": 33,
+   "scratchesDodged": 1,
+   "pickup": {
+    "name": "Joel Farabee",
+    "position": "LW",
+    "gain": 30.7
+   },
+   "topFreeAgent": {
+    "name": "Logan Stankoven",
+    "position": "C",
+    "gain": 5
+   }
+  },
+  {
+   "team": "Team 5",
+   "puckiq": 332.1,
+   "setAndForget": 269.1,
+   "startActive": 332.1,
+   "best": 332.1,
+   "puckiqGames": 40,
+   "setAndForgetGames": 30,
+   "scratchesDodged": 0,
+   "pickup": {
+    "name": "Logan Stankoven",
+    "position": "C",
+    "gain": 19.6
+   },
+   "topFreeAgent": {
+    "name": "Logan Stankoven",
+    "position": "C",
+    "gain": 19.6
+   }
+  },
+  {
+   "team": "Team 6",
+   "puckiq": 297.4,
+   "setAndForget": 266.8,
+   "startActive": 284.3,
+   "best": 317.7,
+   "puckiqGames": 35,
+   "setAndForgetGames": 29,
+   "scratchesDodged": 3,
+   "pickup": {
+    "name": "Joel Farabee",
+    "position": "LW",
+    "gain": 30.7
+   },
+   "topFreeAgent": {
+    "name": "Logan Stankoven",
+    "position": "C",
+    "gain": -3.1
+   }
+  },
+  {
+   "team": "Team 7",
+   "puckiq": 311.8,
+   "setAndForget": 287.6,
+   "startActive": 311.8,
+   "best": 311.8,
+   "puckiqGames": 38,
+   "setAndForgetGames": 33,
+   "scratchesDodged": 0,
+   "pickup": {
+    "name": "Seth Jones",
+    "position": "D",
+    "gain": 17.2
+   },
+   "topFreeAgent": {
+    "name": "Logan Stankoven",
+    "position": "C",
+    "gain": 7.7
+   }
+  },
+  {
+   "team": "Team 8",
+   "puckiq": 247.9,
+   "setAndForget": 282.8,
+   "startActive": 282.8,
+   "best": 310.7,
+   "puckiqGames": 33,
+   "setAndForgetGames": 33,
+   "scratchesDodged": 1,
+   "pickup": {
+    "name": "Seth Jones",
+    "position": "D",
+    "gain": 17.2
+   },
+   "topFreeAgent": {
+    "name": "Logan Stankoven",
+    "position": "C",
+    "gain": 26
+   }
+  },
+  {
+   "team": "Team 9",
+   "puckiq": 454.3,
+   "setAndForget": 418.1,
+   "startActive": 454.3,
+   "best": 473.6,
+   "puckiqGames": 43,
+   "setAndForgetGames": 37,
+   "scratchesDodged": 0,
+   "pickup": {
+    "name": "Jacob Fowler",
+    "position": "G",
+    "gain": 24.8
+   },
+   "topFreeAgent": {
+    "name": "Logan Stankoven",
+    "position": "C",
+    "gain": -18.1
+   }
+  },
+  {
+   "team": "Team 10",
+   "puckiq": 301.3,
+   "setAndForget": 274,
+   "startActive": 301.3,
+   "best": 321.4,
+   "puckiqGames": 39,
+   "setAndForgetGames": 34,
+   "scratchesDodged": 2,
+   "pickup": {
+    "name": "Seth Jones",
+    "position": "D",
+    "gain": 17.2
+   },
+   "topFreeAgent": {
+    "name": "Logan Stankoven",
+    "position": "C",
+    "gain": 5.8
+   }
+  },
+  {
+   "team": "Team 11",
+   "puckiq": 355.5,
+   "setAndForget": 336.4,
+   "startActive": 351.7,
+   "best": 360.9,
+   "puckiqGames": 41,
+   "setAndForgetGames": 37,
+   "scratchesDodged": 3,
+   "pickup": {
+    "name": "Logan Stankoven",
+    "position": "C",
+    "gain": 6.7
+   },
+   "topFreeAgent": {
+    "name": "Logan Stankoven",
+    "position": "C",
+    "gain": 6.7
+   }
+  },
+  {
+   "team": "Team 12",
+   "puckiq": 206.3,
+   "setAndForget": 166.3,
+   "startActive": 206.3,
+   "best": 212.2,
+   "puckiqGames": 37,
+   "setAndForgetGames": 33,
+   "scratchesDodged": 4,
+   "pickup": {
+    "name": "Joel Farabee",
+    "position": "LW",
+    "gain": 30.7
+   },
+   "topFreeAgent": {
+    "name": "Logan Stankoven",
+    "position": "C",
+    "gain": 5.9
+   }
+  }
+ ],
+ "total": {
+  "puckiq": 3582.9,
+  "setAndForget": 3177.9,
+  "startActive": 3595.9,
+  "best": 3803.7,
+  "puckiqGames": 468,
+  "setAndForgetGames": 399,
+  "scratchesDodged": 18
+ }
+}
